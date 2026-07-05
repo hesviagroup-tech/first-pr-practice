@@ -4,7 +4,7 @@ A tiny repo for practicing the GitHub pull request workflow with Claude Code.
 
 ## What this is
 
-This repo exists so we can excercise the full flow: make a change on a branch,
+This repo exists so we can exercise the full flow: make a change on a branch,
 push it, and open a pull request for review.
 
 ## Getting started
